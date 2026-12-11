@@ -1,0 +1,15 @@
+{
+  "name": "ironforge-gym",
+  "private": true,
+  "version": "1.0.0",
+  "description": "IRONFORGE GYM website and gym management API",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c red,cyan \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm run start --prefix backend",
+    "seed:admin": "npm run seed:admin --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
